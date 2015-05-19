@@ -2,9 +2,11 @@
 ## Agenda
 
  - Introductions
- - Talk 1 (Research)
- - Talk 2 (IT Support)
- - What do people want to get out of this group?
+ - Talk (Research): ???
+ - Talk (IT Support): Introducing the IT Support Team (Mat Robinson-Burt)  
+ - Discussion:
+   - What do people want to get out of this group?
+   - ???
  - Next meeting
  - AOB
 
