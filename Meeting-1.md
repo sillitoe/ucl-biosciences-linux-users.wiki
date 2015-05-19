@@ -8,5 +8,5 @@
  - Next meeting
  - AOB
 
-(NB: Feel free to add points)
+(NB: feel free to add points yourself by logging into GitHub and editing this page)
 
