@@ -8,5 +8,5 @@
  - Next meeting
  - AOB
 
-NB: Feel free to add points 
+(NB: Feel free to add points)
 
