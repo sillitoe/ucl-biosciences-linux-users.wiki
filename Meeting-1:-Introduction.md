@@ -1,4 +1,5 @@
-# Agenda (feel free to add points)
+
+## Agenda
 
  - Introductions
  - Talk 1 (Research)
@@ -6,4 +7,6 @@
  - What do people want to get out of this group?
  - Next meeting
  - AOB
+
+NB: Feel free to add points 
 
