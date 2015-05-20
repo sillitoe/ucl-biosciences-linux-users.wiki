@@ -1,5 +1,4 @@
 
 * [Meeting 1: Introduction](Meeting-1)
-  * Date: TBC ([Doodle Poll](http://doodle.com/si4xkpekmcvkb5a4) closes 5pm 20/5/2015)
-  * Room: TBC
-  * [Agenda](Meeting-1)
+  * Date: Mon 8 June, 2015 
+  * Room: Roberts 110
