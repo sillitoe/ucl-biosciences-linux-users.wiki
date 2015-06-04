@@ -1,14 +1,19 @@
+## When?
+
+Monday 8 June @ 13:00 - 14:00 ([Doodle Poll](http://doodle.com/si4xkpekmcvkb5a4))
+
+## Where?
+
+[Roberts 101](https://roombooking.ucl.ac.uk/rb/bookableSpace/roomPhoto.html?room=110&building=045&invoker=EFD) 
 
 ## Agenda
 
  - Introductions
- - Short Talk (Linux in Research): How I learned to love the build (Ian Sillitoe)
- - Short Talk (Linux in IT Support): Introducing the IT Support Team (Mat Robinson-Burt)  
+ - Short Talk (Linux in Research) -- "How I learned to love the build" (Ian Sillitoe)
+ - Short Talk (Linux in IT Support) -- "Introducing the IT Support Team" (Mat Robinson-Burt)  
  - Discussion:
    - What do people want to get out of this group?
    - What can be done to make this group sustainable?
-   - Next meeting?
+   - Next meeting - time, place, format, volunteers?
  - AOB
-
-(NB: feel free to add points yourself by logging into GitHub and editing this page)
 
