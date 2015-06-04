@@ -1,10 +1,8 @@
-## When?
+## Details
 
-Monday 8 June @ 13:00 - 14:00 ([Doodle Poll](http://doodle.com/si4xkpekmcvkb5a4))
+**Date:** Monday 8 June @ 13:00 - 14:00 ([Doodle Poll](http://doodle.com/si4xkpekmcvkb5a4))
 
-## Where?
-
-[Roberts 101](https://roombooking.ucl.ac.uk/rb/bookableSpace/roomPhoto.html?room=110&building=045&invoker=EFD) 
+**Location:** [Roberts 101](https://roombooking.ucl.ac.uk/rb/bookableSpace/roomPhoto.html?room=110&building=045&invoker=EFD) 
 
 ## Agenda
 
