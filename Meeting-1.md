@@ -15,3 +15,20 @@
    - Next meeting - time, place, format, volunteers?
  - AOB
 
+## Present
+
+Chris Barnes (CDB),
+Jon Lees (SMB),
+Remis Lape (NPP),
+Natalie Dawson (SMB),
+Robert Dagil (SMB),
+Ruth Dingle (SMB),
+Andrea Sauerwein (SMB),
+Ian Sillitoe (SMB),
+Mat Robinson-Burt (IT Support),
+Steve Perkins (SMB),
+Lindsay McDermott (SMB),
+Andrew Martin (SMB),
+Christine Orengo (SMB),
+Maria Rodriguez Lopez (GEE),
+Greame Smith (SMB)
