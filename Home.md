@@ -13,6 +13,6 @@ The plan is we do that by meeting up, communicating, sharing ideas, identifying 
  * <s>Ian Sillitoe (Orengo Group) - "How I stopped worrying and learned to love the build"</s>
  * <s>Mat Robinson-Burt (IT Support) - "Meet the IT Support Team"</s>
  * James Hetherington (Software Research Hub) - TBA
- * Chris Barnes (Systems Biology) - "Overview of group research"
+ * Chris Barnes (Systems and Synthetic Biology) - "GPUs for dynamical systems modelling"
  * Steve Perkins - "CCP-SAS: a joint open-source software development project"
 
