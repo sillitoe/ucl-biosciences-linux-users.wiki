@@ -1,5 +1,18 @@
+## Welcome
+
 The main objective of this group is simply to build a community of Linux users in Biosciences. 
 
 The plan is we do that by meeting up, communicating, sharing ideas, identifying needs (both research and IT support).
 
+## Links
+
 * [Slides](https://github.com/sillitoe/ucl-biosciences-linux-users/blob/master/slides) -- any slides from the meetups
+
+## Talks
+
+ * <s>Ian Sillitoe (Orengo Group) - "How I stopped worrying and learned to love the build"</s>
+ * <s>Mat Robinson-Burt (IT Support) - "Meet the IT Support Team"</s>
+ * James Hetherington (Software Research Hub) - TBA
+ * Chris Barnes (Systems Biology) - "Overview of group research"
+ * Steve Perkins - "CCP-SAS: a joint open-source software development project"
+
